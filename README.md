@@ -13,10 +13,11 @@ On my channel, I share my journey as a Software Engineer, focusing on:
 
 ## 📁 Project Index
 
-| # | Project Name | Code Link |
-|---|--------------|-----------|
-| 01 | **How to connect Selenium grid with Playwright for scraping using Python, JS and Go.** | [View Folder](./seleniumgrid_playwright) |
-| 02 | **Build a Tor Proxies Infrastructure (for scraping with Playwright & Requests)** | [View Folder](./torproxies_stem) |
+| # | Project Name | Video URL | Folder |
+|---|--------------|-----------|-----------|
+| 01 | **How to connect Selenium grid with Playwright for scraping using Python, JS and Go.** | [URL](https://youtu.be/OT06-RDFkrI?si=_zzeWIoRSXm-x6Ti) | [View Folder](./seleniumgrid_playwright) |
+| 02 | **Create a Tor proxies infrastructure for scraping** | [URL](https://youtu.be/lxQlpUv0LQE?si=pr_yv8Bttj7grBrb) | [View Folder](./torproxies_stem) |
+| 03 | **How to use BurpSuite for Web Scraping** | [URL](https://youtu.be/ak6qCuYYF2o?si=VF8M5yx0hTho48mD) | - |
 
 ---
 
