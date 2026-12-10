@@ -18,7 +18,7 @@ On my channel, I share my journey as a Software Engineer, focusing on:
 | 01 | **How to connect Selenium grid with Playwright for scraping using Python, JS and Go.** | [URL](https://youtu.be/OT06-RDFkrI?si=_zzeWIoRSXm-x6Ti) | [View Folder](./seleniumgrid_playwright) |
 | 02 | **Create a Tor proxies infrastructure for scraping** | [URL](https://youtu.be/lxQlpUv0LQE?si=pr_yv8Bttj7grBrb) | [View Folder](./torproxies_stem) |
 | 03 | **How to use BurpSuite for Web Scraping** | [URL](https://youtu.be/ak6qCuYYF2o?si=VF8M5yx0hTho48mD) | - |
-| 04 | **How I passed browserscan, deviceandbrowserinfo and fpscanner bot detection tests with selenium** | [URL](https://youtu.be/Y1_Ipct8-r4?si=2GgU0nvDkiR_GPuw) | - |
+| 04 | **How I passed browserscan, deviceandbrowserinfo and fpscanner bot detection tests with selenium** | [URL](https://youtu.be/Y1_Ipct8-r4?si=2GgU0nvDkiR_GPuw) | [View Folder](./hiding_signals_cdp/) |
 
 ---
 
