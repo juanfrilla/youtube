@@ -35,7 +35,7 @@ If you are a recruiter or a fellow developer, let's get in touch:
 * **LinkedIn:** [\[Juan Fran Martín\]](https://www.linkedin.com/in/jfmozaga/)
 * **GitHub:** [@juanfrilla](https://github.com/juanfrilla)
 * **Youtube:** [@jfmozaga](https://www.youtube.com/@jfmozaga)
-* **Support my work:** [☕ Buy me a coffee](TU_LINK_KOFI_AQUI)
+* **Support my work:** [☕ Buy me a coffee](https://ko-fi.com/jfmozaga)
 
 ---
 
