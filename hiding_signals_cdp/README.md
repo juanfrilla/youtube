@@ -10,7 +10,7 @@ It also includes reverse engineering of obfuscated JavaScript using **Webcrack**
 
 I've created a full walkthrough explaining the Selenium configuration, browser fingerprinting techniques, anti-bot detection tests, and JavaScript deobfuscation process.
 
-👉 [Watch the Video on YouTube](https://youtu.be/Y1_Ipct8-r4?si=aM1oW4dohQti6ZsI)
+👉 [Watch the Video on YouTube](https://youtu.be/0iuXRMUcmJA?is=GQdn23qiQm8ABX7F)
 
 ---
 
